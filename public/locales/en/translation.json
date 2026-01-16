@@ -1,0 +1,7 @@
+{
+  "content": {
+    "contentH1": "Create user interfaces from components",
+    "contentP1": "React lets you build user interfaces out of individual pieces called components. Create your own React components like Thumbnail, LikeButton, and Video. Then combine them into entire screens, pages, and apps.",
+    "contentP2": "Nice! You've already got the core idea of using useReducer for managing a todo list — which is a solid choice for more complex state logic. That said, the code can be cleaned up, optimized, and made more readable in a few ways."
+  }
+}
